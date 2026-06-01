@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía — Google Forms + Sheets para Recuperación 202650</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f5f5f3;color:#1a1a1a;padding:2rem 1rem;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto}
+h1{font-size:22px;font-weight:700;color:#1a1a1a;margin-bottom:6px}
+.subtitle{font-size:14px;color:#666;margin-bottom:2rem}
+.card{background:#fff;border-radius:16px;padding:1.75rem;margin-bottom:1.25rem;border:1px solid #e8e8e5}
+.step-header{display:flex;align-items:center;gap:14px;margin-bottom:1.25rem}
+.step-num{width:36px;height:36px;border-radius:50%;background:#1a1a1a;color:#fff;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.step-title{font-size:17px;font-weight:700;color:#1a1a1a}
+.step-sub{font-size:13px;color:#888;margin-top:2px}
+p{font-size:14px;color:#444;margin-bottom:0.75rem;line-height:1.65}
+ul,ol{padding-left:1.25rem;margin-bottom:0.75rem}
+li{font-size:14px;color:#444;margin-bottom:5px;line-height:1.55}
+.tip{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:10px;padding:12px 16px;font-size:13px;color:#1E40AF;margin:1rem 0}
+.tip strong{color:#1D4ED8}
+.warn{background:#FEF3C7;border:1px solid #FDE68A;border-radius:10px;padding:12px 16px;font-size:13px;color:#92400E;margin:1rem 0}
+.warn strong{color:#B45309}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:3px 9px;border-radius:20px;margin-right:4px;margin-bottom:4px}
+.tag-q{background:#EDE9FE;color:#4C1D95}
+.tag-cb{background:#D1FAE5;color:#065F46}
+.tag-mc{background:#DBEAFE;color:#1E40AF}
+.tag-p{font-size:13px;color:#666}
+.q-block{background:#fafaf8;border:1px solid #e8e8e5;border-radius:10px;padding:1rem 1.25rem;margin-bottom:10px}
+.q-title{font-size:14px;font-weight:600;color:#1a1a1a;margin-bottom:6px}
+.q-type{font-size:11px;font-weight:600;padding:2px 8px;border-radius:20px;display:inline-block;margin-bottom:8px}
+.mc{background:#DBEAFE;color:#1E40AF}
+.cb{background:#D1FAE5;color:#065F46}
+.pg{background:#FEF3C7;color:#92400E}
+.tx{background:#FCE7F3;color:#831843}
+.opts{font-size:13px;color:#555;padding-left:1rem}
+.opts li{margin-bottom:3px}
+code{background:#f0f0ee;border-radius:5px;padding:2px 6px;font-family:'Courier New',monospace;font-size:12px;color:#1a1a1a}
+pre{background:#1a1a1a;color:#e8e8e5;border-radius:12px;padding:1.25rem;font-size:12px;font-family:'Courier New',monospace;line-height:1.6;overflow-x:auto;margin:1rem 0;white-space:pre-wrap;word-break:break-word}
+.comment{color:#6EE7B7}
+.kw{color:#93C5FD}
+.str{color:#FCA5A5}
+.fn{color:#FDE68A}
+.section-lbl{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#aaa;margin:1.5rem 0 0.75rem}
+.divider{height:1px;background:#e8e8e5;margin:1.25rem 0}
+.badge-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:1rem}
+.badge{font-size:12px;padding:5px 12px;border-radius:20px;font-weight:600}
+.b-green{background:#D1FAE5;color:#065F46}
+.b-blue{background:#DBEAFE;color:#1E40AF}
+.b-amber{background:#FEF3C7;color:#92400E}
+.b-purple{background:#EDE9FE;color:#4C1D95}
+footer{text-align:center;font-size:12px;color:#aaa;margin-top:2rem;padding-bottom:2rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div style="margin-bottom:2rem">
+  <h1>📋 Google Forms + Sheets — Recuperación 202650</h1>
+  <p class="subtitle">Guía completa para crear el formulario, recolectar respuestas automáticamente y analizarlas en Google Sheets.</p>
+  <div class="badge-row">
+    <span class="badge b-green">✅ Sin costo</span>
+    <span class="badge b-blue">🔗 Enlace compartible</span>
+    <span class="badge b-amber">📊 Respuestas en tiempo real</span>
+    <span class="badge b-purple">📱 Funciona en celular</span>
+  </div>
+</div>
+
+<!-- PASO 1 -->
+<div class="card">
+  <div class="step-header">
+    <div class="step-num">1</div>
+    <div><div class="step-title">Crear el formulario</div><div class="step-sub">forms.google.com · 5 minutos</div></div>
+  </div>
+  <ol>
+    <li>Ve a <strong>forms.google.com</strong> e inicia sesión con tu cuenta institucional o Gmail.</li>
+    <li>Haz clic en <strong>+ En blanco</strong> para crear un formulario nuevo.</li>
+    <li>En el título escribe: <strong>Disponibilidad para clases de recuperación — Semestre 202650</strong></li>
+    <li>En la descripción escribe:<br>
+      <em>"Estaré en estancia doctoral del 19 de julio al 2 de agosto. Necesito recuperar 8 horas por materia. Tu respuesta define cómo y cuándo organizamos la recuperación. La encuesta toma menos de 3 minutos y es anónima."</em>
+    </li>
+  </ol>
+  <div class="tip">💡 <strong>Tip:</strong> En el ícono de paleta (🎨 arriba a la derecha) puedes cambiar el color del encabezado al color institucional de tu universidad.</div>
+</div>
+
+<!-- PASO 2 — PREGUNTAS -->
+<div class="card">
+  <div class="step-header">
+    <div class="step-num">2</div>
+    <div><div class="step-title">Agregar las preguntas</div><div class="step-sub">Copia esta estructura exacta en el formulario</div></div>
+  </div>
+
+  <div class="section-lbl">Sección 1 — Datos generales</div>
+
+  <div class="q-block">
+    <div class="q-type mc">Opción múltiple</div>
+    <div class="q-title">¿Cómo prefieres organizar las 8 horas de recuperación?</div>
+    <ul class="opts">
+      <li>📆 4 sesiones de 2h (una por semana, flexible)</li>
+      <li>🌅 Jornada intensiva: 6h presencial + 2h video en un solo día</li>
+      <li>📅 2 sesiones de 4h (dos bloques en fin de semana)</li>
+      <li>🎛 Mixto: 4h presencial + 4h video a tu ritmo</li>
+    </ul>
+    <p style="font-size:12px;color:#aaa;margin-top:6px">⚠️ Marcar como <strong>Obligatoria</strong></p>
+  </div>
+
+  <div class="q-block">
+    <div class="q-type cb">Casillas de verificación</div>
+    <div class="q-title">¿En qué bloques generales tienes disponibilidad? (selecciona todos los que aplican)</div>
+    <ul class="opts">
+      <li>Lunes a viernes — Mañana (8:00–12:00)</li>
+      <li>Lunes a viernes — Tarde (12:00–17:00)</li>
+      <li>Lunes a viernes — Noche (17:00–21:00)</li>
+      <li>Sábado — Mañana (8:00–12:00)</li>
+      <li>Sábado — Tarde (13:00–18:00)</li>
+      <li>Sábado — Noche (18:00–22:00)</li>
+      <li>Domingo — Mañana (8:00–12:00)</li>
+      <li>Domingo — Tarde (13:00–18:00)</li>
+      <li>Domingo — Noche (18:00–22:00)</li>
+      <li>Solo fines de semana</li>
+    </ul>
+  </div>
+
+  <div class="q-block">
+    <div class="q-type mc">Opción múltiple</div>
+    <div class="q-title">¿Trabajas actualmente?</div>
+    <ul class="opts">
+      <li>No trabajo</li>
+      <li>Sí — turno mañana</li>
+      <li>Sí — turno tarde/noche</li>
+      <li>Sí — turno completo</li>
+      <li>Sí — trabajo fines de semana</li>
+    </ul>
+  </div>
+
+  <div class="divider"></div>
+  <div class="section-lbl">Sección 2 — Horarios por materia</div>
+  <p style="font-size:13px;color:#666;margin-bottom:1rem">Crea <strong>una pregunta de casillas por cada materia</strong> siguiendo este modelo. Repite para las 5 materias.</p>
+
+  <div class="q-block">
+    <div class="q-type cb">Casillas de verificación</div>
+    <div class="q-title">TÉCNICA DE NEGOCIACIÓN Y COMERCIALIZACIÓN INT. (NRC 30159) — Horarios disponibles para recuperación</div>
+    <ul class="opts">
+      <li>No estoy inscrito en esta materia</li>
+      <li>— ENTRE SEMANA —</li>
+      <li>Lunes 17:00–19:00</li>
+      <li>Viernes 17:00–19:00</li>
+      <li>— SÁBADO —</li>
+      <li>Sábado 8:00–10:00</li>
+      <li>Sábado 10:00–12:00</li>
+      <li>Sábado 8:00–14:00 (jornada mañana)</li>
+      <li>Sábado 13:00–15:00</li>
+      <li>Sábado 15:00–17:00</li>
+      <li>Sábado 17:00–19:00</li>
+      <li>Sábado 14:00–20:00 (jornada tarde)</li>
+      <li>Sábado 19:00–21:00</li>
+      <li>Sábado 20:00–22:00</li>
+      <li>— DOMINGO —</li>
+      <li>Domingo 9:00–11:00</li>
+      <li>Domingo 11:00–13:00</li>
+      <li>Domingo 9:00–15:00 (jornada mañana)</li>
+      <li>Domingo 14:00–16:00</li>
+      <li>Domingo 16:00–18:00</li>
+      <li>Domingo 14:00–20:00 (jornada tarde)</li>
+      <li>Domingo 18:00–20:00</li>
+      <li>Domingo 20:00–22:00</li>
+    </ul>
+    <p style="font-size:12px;color:#aaa;margin-top:8px">Repite esta misma estructura para: Innovación M&D 1 (NRC 30111), Innovación M&D 2 (NRC 30113), Inteligencia Neg. Int. 1 (NRC 30117) e Inteligencia Neg. Int. 2 (NRC 30118), ajustando las horas huecas de cada una.</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="q-block">
+    <div class="q-type tx">Respuesta larga</div>
+    <div class="q-title">Comentarios u otras limitaciones de horario (opcional)</div>
+    <ul class="opts">
+      <li>Placeholder: "Ej: tengo otra materia los sábados en la mañana, prefiero que no sea muy tarde..."</li>
+    </ul>
+  </div>
+
+  <div class="tip">💡 <strong>Cómo agregar secciones visuales en Google Forms:</strong> Haz clic en el ícono de <strong>título y descripción</strong> (T̲) entre preguntas para agregar encabezados como "— SÁBADO —" dentro de las opciones, o usa el botón de <strong>Añadir sección</strong> para separar por materia.</div>
+</div>
+
+<!-- PASO 3 — CONFIGURAR -->
+<div class="card">
+  <div class="step-header">
+    <div class="step-num">3</div>
+    <div><div class="step-title">Configurar respuestas y privacidad</div><div class="step-sub">Configuración · 2 minutos</div></div>
+  </div>
+  <ol>
+    <li>Haz clic en el ícono de <strong>⚙️ Configuración</strong> (arriba a la derecha).</li>
+    <li>En la pestaña <strong>Respuestas</strong>:
+      <ul>
+        <li>Desactiva <em>"Recopilar direcciones de email"</em> → para que sea anónimo.</li>
+        <li>Activa <em>"Limitar a 1 respuesta"</em> solo si quieres evitar duplicados (requiere inicio de sesión).</li>
+        <li>Activa <em>"Permitir editar respuestas después de enviar"</em> → útil si el estudiante se equivocó.</li>
+      </ul>
+    </li>
+    <li>En la pestaña <strong>Presentación</strong>:
+      <ul>
+        <li>Activa <em>"Mostrar barra de progreso"</em>.</li>
+        <li>En el mensaje de confirmación escribe: <em>"¡Gracias! Tu respuesta fue registrada. Estaré publicando el horario de recuperación a la brevedad."</em></li>
+      </ul>
+    </li>
+  </ol>
+  <div class="warn">⚠️ <strong>Importante:</strong> Si activas "Limitar a 1 respuesta", los estudiantes deben estar en sesión con su cuenta Google. Si prefieren anonimato completo, desactívala.</div>
+</div>
+
+<!-- PASO 4 — SHEETS -->
+<div class="card">
+  <div class="step-header">
+    <div class="step-num">4</div>
+    <div><div class="step-title">Conectar con Google Sheets</div><div class="step-sub">Las respuestas llegarán automáticamente a una hoja de cálculo</div></div>
+  </div>
+  <ol>
+    <li>Ve a la pestaña <strong>Respuestas</strong> (parte superior del formulario).</li>
+    <li>Haz clic en el ícono de <strong>Google Sheets</strong> 📊 (arriba a la derecha de esa pestaña).</li>
+    <li>Selecciona <strong>"Crear una hoja de cálculo nueva"</strong> y ponle nombre: <em>Respuestas — Recuperación 202650</em></li>
+    <li>Google Sheets se abre automáticamente. Cada vez que un estudiante responde, aparece una fila nueva en tiempo real.</li>
+  </ol>
+  <div class="tip">💡 <strong>Tip:</strong> Activa notificaciones en Google Sheets (Herramientas → Reglas de notificación → Al enviar respuesta) para recibir un correo cada vez que alguien contesta.</div>
+</div>
+
+<!-- PASO 5 — APPS SCRIPT -->
+<div class="card">
+  <div class="step-header">
+    <div class="step-num">5</div>
+    <div><div class="step-title">Script para análisis automático</div><div class="step-sub">Apps Script — pega este código en tu Google Sheet para obtener un resumen automático</div></div>
+  </div>
+  <p>Este script genera automáticamente una hoja de resumen con los horarios más votados por materia cada vez que llegas a la hoja de cálculo.</p>
+  <ol>
+    <li>En Google Sheets ve a <strong>Extensiones → Apps Script</strong>.</li>
+    <li>Borra el código que aparece y pega el siguiente:</li>
+  </ol>
+
+<pre><span class="comment">// ============================================================
+// RESUMEN AUTOMÁTICO — Encuesta Recuperación 202650
+// Pega este código en Extensiones → Apps Script
+// Guarda (Ctrl+S) y ejecuta la función "generarResumen"
+// ============================================================</span>
+
+<span class="kw">function</span> <span class="fn">generarResumen</span>() {
+  <span class="kw">const</span> ss = SpreadsheetApp.<span class="fn">getActiveSpreadsheet</span>();
+  <span class="kw">const</span> datosSheet = ss.<span class="fn">getSheets</span>()[0]; <span class="comment">// Primera hoja = respuestas</span>
+  <span class="kw">const</span> datos = datosSheet.<span class="fn">getDataRange</span>().<span class="fn">getValues</span>();
+
+  <span class="kw">if</span> (datos.length &lt; 2) {
+    SpreadsheetApp.getUi().<span class="fn">alert</span>(<span class="str">"Aún no hay respuestas registradas."</span>);
+    <span class="kw">return</span>;
+  }
+
+  <span class="comment">// Crear o limpiar hoja de resumen</span>
+  <span class="kw">let</span> resSheet = ss.<span class="fn">getSheetByName</span>(<span class="str">"📊 Resumen"</span>);
+  <span class="kw">if</span> (!resSheet) resSheet = ss.<span class="fn">insertSheet</span>(<span class="str">"📊 Resumen"</span>);
+  <span class="kw">else</span> resSheet.<span class="fn">clearContents</span>();
+
+  <span class="kw">const</span> encabezados = datos[0];
+  <span class="kw">const</span> respuestas = datos.<span class="fn">slice</span>(1);
+  <span class="kw">const</span> totalResp = respuestas.length;
+
+  <span class="comment">// Estilo del encabezado</span>
+  resSheet.<span class="fn">getRange</span>(<span class="str">"A1:D1"</span>).<span class="fn">merge</span>();
+  resSheet.<span class="fn">getRange</span>(<span class="str">"A1"</span>).<span class="fn">setValue</span>(
+    <span class="str">`📋 Resumen Encuesta — Recuperación 202650 | ${totalResp} respuestas | Actualizado: ${new Date().toLocaleString("es-EC")}`</span>
+  ).<span class="fn">setFontWeight</span>(<span class="str">"bold"</span>).<span class="fn">setBackground</span>(<span class="str">"#1a1a1a"</span>).<span class="fn">setFontColor</span>(<span class="str">"#ffffff"</span>).<span class="fn">setFontSize</span>(12);
+
+  <span class="kw">let</span> fila = 3;
+
+  <span class="comment">// — FUNCIÓN AUXILIAR: contar opciones en columnas de casillas —</span>
+  <span class="kw">function</span> <span class="fn">contarOpciones</span>(colIndex) {
+    <span class="kw">const</span> conteo = {};
+    respuestas.<span class="fn">forEach</span>(r => {
+      <span class="kw">const</span> val = r[colIndex];
+      <span class="kw">if</span> (!val) <span class="kw">return</span>;
+      val.<span class="fn">toString</span>().<span class="fn">split</span>(<span class="str">", "</span>).<span class="fn">forEach</span>(opt => {
+        opt = opt.<span class="fn">trim</span>();
+        <span class="kw">if</span> (opt) conteo[opt] = (conteo[opt] || 0) + 1;
+      });
+    });
+    <span class="kw">return</span> Object.<span class="fn">entries</span>(conteo).<span class="fn">sort</span>((a, b) => b[1] - a[1]);
+  }
+
+  <span class="comment">// — FUNCIÓN AUXILIAR: escribir sección —</span>
+  <span class="kw">function</span> <span class="fn">escribirSeccion</span>(titulo, datos, color) {
+    resSheet.<span class="fn">getRange</span>(fila, 1, 1, 4).<span class="fn">merge</span>();
+    resSheet.<span class="fn">getRange</span>(fila, 1).<span class="fn">setValue</span>(titulo)
+      .<span class="fn">setFontWeight</span>(<span class="str">"bold"</span>).<span class="fn">setBackground</span>(color || <span class="str">"#DBEAFE"</span>)
+      .<span class="fn">setFontColor</span>(<span class="str">"#1E40AF"</span>).<span class="fn">setFontSize</span>(11);
+    fila++;
+
+    resSheet.<span class="fn">getRange</span>(fila, 1).<span class="fn">setValue</span>(<span class="str">"Opción"</span>).<span class="fn">setFontWeight</span>(<span class="str">"bold"</span>);
+    resSheet.<span class="fn">getRange</span>(fila, 2).<span class="fn">setValue</span>(<span class="str">"Votos"</span>).<span class="fn">setFontWeight</span>(<span class="str">"bold"</span>);
+    resSheet.<span class="fn">getRange</span>(fila, 3).<span class="fn">setValue</span>(<span class="str">"% del total"</span>).<span class="fn">setFontWeight</span>(<span class="str">"bold"</span>);
+    resSheet.<span class="fn">getRange</span>(fila, 4).<span class="fn">setValue</span>(<span class="str">"Barra"</span>).<span class="fn">setFontWeight</span>(<span class="str">"bold"</span>);
+    fila++;
+
+    datos.<span class="fn">forEach</span>(([opt, cnt]) => {
+      <span class="kw">const</span> pct = <span class="fn">Math.round</span>((cnt / totalResp) * 100);
+      <span class="kw">const</span> barra = <span class="str">"█"</span>.<span class="fn">repeat</span>(<span class="fn">Math.round</span>(pct / 5));
+      resSheet.<span class="fn">getRange</span>(fila, 1).<span class="fn">setValue</span>(opt);
+      resSheet.<span class="fn">getRange</span>(fila, 2).<span class="fn">setValue</span>(cnt);
+      resSheet.<span class="fn">getRange</span>(fila, 3).<span class="fn">setValue</span>(pct + <span class="str">"%"</span>);
+      resSheet.<span class="fn">getRange</span>(fila, 4).<span class="fn">setValue</span>(barra).<span class="fn">setFontColor</span>(<span class="str">"#3B82F6"</span>);
+      fila++;
+    });
+    fila++; <span class="comment">// espacio entre secciones</span>
+  }
+
+  <span class="comment">// — PROCESAR CADA PREGUNTA —
+  // Ajusta los índices (colIndex) según el orden de tus preguntas en el Sheet.
+  // La columna 0 = Marca temporal, 1 = primera pregunta, 2 = segunda, etc.</span>
+
+  <span class="comment">// Pregunta 1: Formato preferido (índice 1)</span>
+  <span class="fn">escribirSeccion</span>(<span class="str">"🗂 FORMATO PREFERIDO"</span>, <span class="fn">contarOpciones</span>(1), <span class="str">"#EDE9FE"</span>);
+
+  <span class="comment">// Pregunta 2: Disponibilidad general (índice 2)</span>
+  <span class="fn">escribirSeccion</span>(<span class="str">"🕐 DISPONIBILIDAD GENERAL"</span>, <span class="fn">contarOpciones</span>(2), <span class="str">"#D1FAE5"</span>);
+
+  <span class="comment">// Pregunta 3: Trabajo (índice 3)</span>
+  <span class="fn">escribirSeccion</span>(<span class="str">"💼 SITUACIÓN LABORAL"</span>, <span class="fn">contarOpciones</span>(3), <span class="str">"#FEF3C7"</span>);
+
+  <span class="comment">// Preguntas 4-8: Horarios por materia
+  // ⚠️ Ajusta los índices si tu formulario tiene un orden distinto</span>
+  <span class="kw">const</span> materias = [
+    { nombre: <span class="str">"🌐 NEGOCIACIÓN Y COMERCIALIZACIÓN INT. (NRC 30159)"</span>, col: 4 },
+    { nombre: <span class="str">"📈 INNOVACIÓN MERCADOS Y DESARROLLO 1 (NRC 30111)"</span>, col: 5 },
+    { nombre: <span class="str">"📈 INNOVACIÓN MERCADOS Y DESARROLLO 2 (NRC 30113)"</span>, col: 6 },
+    { nombre: <span class="str">"📊 INTELIGENCIA DE NEGOCIOS INT. 1 (NRC 30117)"</span>, col: 7 },
+    { nombre: <span class="str">"📊 INTELIGENCIA DE NEGOCIOS INT. 2 (NRC 30118)"</span>, col: 8 },
+  ];
+
+  materias.<span class="fn">forEach</span>(m => {
+    <span class="fn">escribirSeccion</span>(m.nombre, <span class="fn">contarOpciones</span>(m.col).<span class="fn">slice</span>(0, 10), <span class="str">"#DBEAFE"</span>);
+  });
+
+  <span class="comment">// Formato de columnas</span>
+  resSheet.<span class="fn">setColumnWidth</span>(1, 320);
+  resSheet.<span class="fn">setColumnWidth</span>(2, 60);
+  resSheet.<span class="fn">setColumnWidth</span>(3, 80);
+  resSheet.<span class="fn">setColumnWidth</span>(4, 200);
+  resSheet.<span class="fn">activate</span>();
+
+  SpreadsheetApp.getUi().<span class="fn">alert</span>(<span class="str">`✅ Resumen generado con ${totalResp} respuestas.`</span>);
+}
+
+<span class="comment">// Ejecutar automáticamente al abrir el archivo</span>
+<span class="kw">function</span> <span class="fn">onOpen</span>() {
+  SpreadsheetApp.<span class="fn">getUi</span>()
+    .<span class="fn">createMenu</span>(<span class="str">"📊 Recuperación"</span>)
+    .<span class="fn">addItem</span>(<span class="str">"Generar resumen de respuestas"</span>, <span class="str">"generarResumen"</span>)
+    .<span class="fn">addToUi</span>();
+}
+</pre>
+
+  <ol start="3">
+    <li>Haz clic en <strong>Guardar</strong> (ícono de disco 💾 o Ctrl+S).</li>
+    <li>Haz clic en <strong>Ejecutar</strong> ▶ seleccionando la función <code>generarResumen</code>.</li>
+    <li>La primera vez te pedirá permisos — acéptalos.</li>
+    <li>Aparecerá una nueva hoja llamada <strong>"📊 Resumen"</strong> con los resultados ordenados por votos.</li>
+  </ol>
+
+  <div class="tip">💡 <strong>Menú personalizado:</strong> Después de instalar el script, cada vez que abras el Sheet verás un menú <strong>"📊 Recuperación"</strong> arriba. Haz clic ahí para regenerar el resumen con las respuestas más recientes.</div>
+  <div class="warn">⚠️ <strong>Ajusta los índices de columna</strong> (<code>col: 4</code>, <code>col: 5</code>, etc.) según el orden real de preguntas en tu Sheet. La columna 0 siempre es la marca de tiempo, y las demás dependen del orden en que creaste las preguntas.</div>
+</div>
+
+<!-- PASO 6 — ENLACE -->
+<div class="card">
+  <div class="step-header">
+    <div class="step-num">6</div>
+    <div><div class="step-title">Obtener y distribuir el enlace</div><div class="step-sub">30 segundos</div></div>
+  </div>
+  <ol>
+    <li>En el formulario, haz clic en el botón <strong>Enviar</strong> (arriba a la derecha, ícono de avión ✉️).</li>
+    <li>Selecciona la pestaña del <strong>ícono de enlace 🔗</strong>.</li>
+    <li>Activa <em>"Acortar URL"</em> para obtener un enlace más corto.</li>
+    <li>Copia el enlace y compártelo por WhatsApp, correo o tu plataforma (Moodle, Canvas, Teams).</li>
+  </ol>
+  <div class="tip">💡 <strong>Código QR:</strong> Pega el enlace en <a href="https://qr.io" style="color:#1D4ED8">qr.io</a> para generar un código QR que puedes proyectar en clase o incluir en el silabo.</div>
+</div>
+
+<!-- RESUMEN FINAL -->
+<div class="card" style="background:#1a1a1a;color:#e8e8e5;border-color:#1a1a1a">
+  <div class="step-header">
+    <div class="step-num" style="background:#fff;color:#1a1a1a">✓</div>
+    <div><div class="step-title" style="color:#fff">Checklist final</div><div class="step-sub" style="color:#888">Antes de distribuir</div></div>
+  </div>
+  <ul style="color:#ccc;font-size:14px;padding-left:1.25rem">
+    <li style="margin-bottom:6px">☐ Título y descripción con fechas correctas (19 jul – 2 ago)</li>
+    <li style="margin-bottom:6px">☐ Pregunta de formato marcada como obligatoria</li>
+    <li style="margin-bottom:6px">☐ 5 materias con sus NRC y horarios huecas correctos</li>
+    <li style="margin-bottom:6px">☐ Recopilación de emails desactivada (anonimato)</li>
+    <li style="margin-bottom:6px">☐ Respuestas vinculadas a Google Sheets</li>
+    <li style="margin-bottom:6px">☐ Script de Apps Script instalado y probado</li>
+    <li style="margin-bottom:6px">☐ Mensaje de confirmación personalizado</li>
+    <li style="margin-bottom:6px">☐ Enlace copiado y listo para compartir</li>
+  </ul>
+</div>
+
+<footer>Guía generada para el semestre 202650 · Uso interno docente</footer>
+</div>
+</body>
+</html>
